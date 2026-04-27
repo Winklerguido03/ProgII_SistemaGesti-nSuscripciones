@@ -19,8 +19,13 @@ public class GestorSuscripciones {
         }
     }
 
-    public void FiltrarSuscripciones(){
-
+    public Suscripción FiltrarSuscripciones(int codigo){
+        for (Suscripción s : listaSuscripciones) {
+            if (s.getCodSuscripción() == codigo) {
+                return s;
+            }
+        }
+        return null;
     }
 
 }

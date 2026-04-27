@@ -1,10 +1,13 @@
 package entities;
 
+import enums.TipoSuscripcion;
+
 public class Suscripción {
 
     private int idUsuario;
     private int diasVigencia;
     private int codSuscripción;
+    private TipoSuscripcion tipo;
 
     private int contador = 0;
 
@@ -39,6 +42,14 @@ public class Suscripción {
 
     public void setCodSuscripción(int codSuscripción) {
         this.codSuscripción = codSuscripción;
+    }
+
+    public TipoSuscripcion getTipo() {
+        return tipo;
+    }
+
+    public void setTipo(TipoSuscripcion tipo) {
+        this.tipo = tipo;
     }
 
     @Override
