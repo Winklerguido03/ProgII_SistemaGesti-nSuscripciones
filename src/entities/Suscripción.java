@@ -1,0 +1,52 @@
+package entities;
+
+public class Suscripción {
+
+    private int idUsuario;
+    private int diasVigencia;
+    private int codSuscripción;
+
+    private int contador = 0;
+
+    public Suscripción() {
+    }
+
+    public Suscripción(int idUsuario, int diasVigencia, int codSuscripción) {
+        this.idUsuario = idUsuario;
+        this.diasVigencia = diasVigencia;
+        this.codSuscripción = contador++;
+    }
+
+    public int getIdUsuario() {
+        return idUsuario;
+    }
+
+    public void setIdUsuario(int idUsuario) {
+        this.idUsuario = idUsuario;
+    }
+
+    public int getDiasVigencia() {
+        return diasVigencia;
+    }
+
+    public void setDiasVigencia(int diasVigencia) {
+        this.diasVigencia = diasVigencia;
+    }
+
+    public int getCodSuscripción() {
+        return codSuscripción;
+    }
+
+    public void setCodSuscripción(int codSuscripción) {
+        this.codSuscripción = codSuscripción;
+    }
+
+    @Override
+    public String toString() {
+        return "Suscripción{" +
+                "idUsuario=" + idUsuario +
+                ", diasVigencia=" + diasVigencia +
+                ", codSuscripción=" + codSuscripción +
+                '}';
+    }
+}
