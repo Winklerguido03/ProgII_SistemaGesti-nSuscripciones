@@ -6,8 +6,8 @@ public class SuscripciónFamiliar extends Suscripción{
 
     private int PinAccesoFamiliar;
 
-    public SuscripciónFamiliar(int idUsuario,int diasVigencia,int codSuscripción,int PinAccesoFamiliar){
-        super(idUsuario,diasVigencia,codSuscripción);
+    public SuscripciónFamiliar(int idUsuario,int diasVigencia,int PinAccesoFamiliar){
+        super(idUsuario,diasVigencia);
         validarPin(PinAccesoFamiliar);
         this.PinAccesoFamiliar=PinAccesoFamiliar;
     }

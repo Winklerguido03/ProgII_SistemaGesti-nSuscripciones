@@ -14,7 +14,7 @@ public class Suscripción {
     public Suscripción() {
     }
 
-    public Suscripción(int idUsuario, int diasVigencia, int codSuscripción) {
+    public Suscripción(int idUsuario, int diasVigencia) {
         this.idUsuario = idUsuario;
         this.diasVigencia = diasVigencia;
         this.codSuscripción = contador++;
